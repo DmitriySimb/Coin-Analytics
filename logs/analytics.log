@@ -1,0 +1,10 @@
+2025-04-29 08:47:03,383 Reading file: /coin_analytics/data/data.csv
+2025-04-29 08:47:03,383 File successfully parsed: 11 rows
+2025-04-29 08:47:03,384 Calculating counts of heads and tails
+2025-04-29 08:47:03,384 Counts calculated: heads=5, tails=6
+2025-04-29 08:47:03,384 Calculating fractions
+2025-04-29 08:47:03,384 Fractions calculated: heads=0.4545, tails=0.5455
+2025-04-29 08:47:03,384 Predicting 3 random observations
+2025-04-29 08:47:03,384 Random prediction result: [[1, 0], [1, 0], [1, 0]]
+2025-04-29 08:47:03,384 Saving file: /coin_analytics/output/report.txt
+2025-04-29 08:47:03,384 File successfully saved
